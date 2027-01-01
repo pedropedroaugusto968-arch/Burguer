@@ -1,0 +1,31 @@
+{
+  "name": "burger-studio",
+  "version": "3.1.0",
+  "description": "Cardápio interativo de portfólio com React, Vite e Motion.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "start": "node serve.mjs",
+    "test": "node --test tests/catalog.test.mjs",
+    "test:ui": "npm run build && node tests/ui-smoke.mjs",
+    "build:pages": "npm run build && node scripts/prepare-pages.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource-variable/outfit": "^6.0.1",
+    "lucide-react": "^1.98.0",
+    "motion": "^15.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6"
+  },
+  "private": true,
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
